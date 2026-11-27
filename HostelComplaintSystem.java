@@ -1,6 +1,3 @@
-// Name=Anshul Gaur
-// Roll No: 24BCON0388
-// Section:B
 import javax.swing.*;
 import javax.swing.border.*;
 import javax.swing.table.DefaultTableModel;
